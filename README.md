@@ -15,17 +15,17 @@
 │   └── data_expanded.json         # Выборка на базе MuSeRC (200 примеров с расширенными данными)
 └── summarization/
     ├── xlsum/                     # Ключ маппинга: id
-    │   ├── train/data_clean.json
-    │   ├── validation/data_clean.json
-    │   └── test/data_clean.json
+    │   ├── train/data_expanded.json
+    │   ├── validation/data_expanded.json
+    │   └── test/data_expanded.json
     ├── mlsum/                     # Ключ маппинга: url
-    │   ├── train/data_clean.json
-    │   ├── validation/data_clean.json
-    │   └── test/data_clean.json
+    │   ├── train/data_expanded.json
+    │   ├── validation/data_expanded.json
+    │   └── test/data_expanded.json
     └── gazeta/                    # Ключ маппинга: url
-        ├── train/data_clean.json
-        ├── validation/data_clean.json
-        └── test/data_clean.json
+        ├── train/data_expanded.json
+        ├── validation/data_expanded.json
+        └── test/data_expanded.json
 ```
 
 ## Правила маппинга ID (для `summarization`)
